@@ -1,15 +1,8 @@
 # Pedro Pessanha — Data Science Portfolio
 
-Olá! Sou o Pedro Pessanha, estudante de Ciência de Dados pela FIAP 
-com formação prevista para 2026. Esse repositório reúne os projetos 
-práticos que desenvolvi ao longo do curso, cobrindo desde análise 
-exploratória e machine learning até modelagem dimensional e visualização 
-de dados.
+Olá! Sou Pedro Pessanha, formado em Ciência de Dados pela FIAP em junho de 2026. Este repositório reúne os projetos que desenvolvi durante o curso, de análise exploratória e visualização de dados a machine learning e modelagem dimensional.
 
-Atualmente atuo como Analista de Suporte N1 na Minsait, atendendo 
-o cliente Petrobras, onde desenvolvi visão analítica monitorando KPIs 
-como CSAT e IBL. Estou em transição para a área de dados e esses 
-projetos refletem essa jornada.
+Atualmente atuo como Analista de Suporte Sênior na Minsait, no atendimento a sistemas corporativos e de engenharia. Uso SQL para investigar inconsistências e acompanho indicadores operacionais como CSAT, SLA e backlog. No portfólio, mostro como aplico Python, SQL e Power BI em projetos de Dados e BI.
 
 ---
 
