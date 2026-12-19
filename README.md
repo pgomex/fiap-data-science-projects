@@ -10,6 +10,10 @@ Projeto para o e-commerce fictício Melhores Compras. Analisa vendas da linha Pe
 
 **Ferramentas:** Python (Pandas, NumPy, Matplotlib, Seaborn e Scikit-learn), Power BI e Excel.
 
+## [2º ano, Fase 4 — Análise de clientes e categorias](fase-4-analise-clientes)
+
+Resumo de uma análise exploratória de clientes e categorias de vendas para o e-commerce fictício Melhores Compras. A pasta explica o escopo e os limites da entrega.
+
 ## [2º ano, Fase 2 — Modelagem de dados](fase-2-modelagem-dados/)
 
 Modelo para organizar uma pesquisa de satisfação das entregas do e-commerce fictício Melhores Compras. O diagrama e os scripts definem a estrutura para análise por cliente, produto, localização, centro de distribuição e tempo; não há dados de respostas.
