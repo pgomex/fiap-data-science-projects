@@ -1,60 +1,25 @@
-# 📊 Data Viz & Data Science — Melhores Compras
+# Análise de vendas e publicidade — Melhores Compras
 
-Projeto desenvolvido durante o Tecnólogo em Ciência de Dados na FIAP, 
-com foco em visualização de dados e ciência de dados aplicada a um 
-e-commerce fictício chamado Melhores Compras.
+Trabalho em grupo para o tecnólogo em Ciência de Dados da FIAP. Em um cenário fictício de e-commerce, o projeto reúne análise de vendas da linha PetShop e um estudo de gastos em publicidade.
 
----
+## Vendas da linha PetShop
 
-## 🧠 Contexto
+O trabalho em Power BI examina vendas de 2020 a 2024 por região, produto, período, forma de pagamento e centro de distribuição. Nesta pasta estão a planilha de vendas e os documentos do projeto; não há arquivo interativo do Power BI.
 
-A Melhores Compras precisava entender o comportamento de vendas da linha 
-PetShop ao longo de 5 anos e otimizar seus investimentos em publicidade. 
-Dois desafios distintos, duas soluções diferentes.
+## Publicidade
 
----
+No notebook, o grupo explora correlações e ajusta uma regressão linear usando gastos e tipo de mídia para estimar a previsão inicial de aumento de vendas presente na base. Na divisão de teste exibida, o R² é 0,9678. É um exercício com dados fictícios: o resultado não demonstra causalidade nem retorno real por canal.
 
-## 📁 O que tem aqui
+## Arquivos
 
-### 1. Dashboard Estratégico de Vendas (Power BI)
-Análise de 250 mil registros de vendas entre 2020 e 2024, com foco em:
-- Tendências de vendas por região, produto e período
-- Formas de pagamento mais utilizadas
-- Performance por centro de distribuição
-- KPIs estratégicos para a área comercial
+- [Notebook de publicidade](Analise_ROI.ipynb): código, gráficos e modelo.
+- [Base de publicidade](Gastos_Publicidade_MelhoresCompras.csv): dados usados no notebook.
+- [Base de vendas PetShop](PetShop_1.xlsx): planilha utilizada no projeto.
+- [Documento do painel](Power_BI_pet_shop.docx): apresentação do trabalho em Power BI.
+- [Questões respondidas](analise_petshop_questoes_respondidas.docx): análise das vendas.
 
-### 2. Regressão Linear para ROI de Marketing
-Modelo preditivo desenvolvido em Python para entender o impacto de cada 
-canal de publicidade nas vendas. O objetivo era responder uma pergunta 
-simples mas valiosa: onde vale mais a pena investir?
+## Como consultar
 
-Técnicas utilizadas:
-- Análise de correlação entre variáveis
-- Variáveis dummy para categorias de mídia
-- Regressão Linear com avaliação por R²
-- Visualizações com Matplotlib e Seaborn
+O notebook foi preparado para o Google Colab e pede o upload da base de publicidade. Os gráficos e resultados também podem ser vistos na prévia do GitHub.
 
----
-
-## 🛠️ Tecnologias
-
-- Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
-- Power BI
-- Excel
-
----
-
-## 📌 Principais resultados
-
-- Identificação dos canais de mídia com melhor retorno sobre investimento
-- Dashboard interativo com visão estratégica de 5 anos de vendas
-- Modelo de regressão capaz de prever variações de vendas com base 
-nos investimentos em publicidade
-
----
-
-## 👨‍💻 Sobre
-
-Projeto acadêmico desenvolvido em grupo na FIAP como parte da grade 
-curricular do curso de Ciência de Dados. Os dados utilizados são 
-fictícios e foram fornecidos pela instituição.
+**Ferramentas:** Python (Pandas, NumPy, Matplotlib, Seaborn e Scikit-learn), Power BI e Excel.
