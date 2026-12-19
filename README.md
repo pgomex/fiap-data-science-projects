@@ -33,3 +33,5 @@ Script que agrupa ocorrências do SAC por data e gera um gráfico de barras. A p
 Estrutura de banco de dados em Oracle para um sistema de gerenciamento de vídeos e exercício em Python para classificar a satisfação no atendimento. São artefatos acadêmicos, não uma implantação validada.
 
 **Ferramentas:** SQL Oracle e Python.
+## [1º ano, Fase 2 — Cadastro de produtos](1-ano-fase-2-produtos/)
+Exercício em Python para cadastrar produtos e gerar um arquivo CSV. A pasta explica o funcionamento e os limites do script.
