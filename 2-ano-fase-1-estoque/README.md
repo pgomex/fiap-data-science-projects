@@ -12,3 +12,9 @@ Trabalho em grupo do curso de Ciência de Dados da FIAP para o e-commerce fictí
 ## Observações
 
 Os scripts foram gerados para Oracle Database 11g e não foram executados nesta revisão. O arquivo de remoção usa DROP TABLE e pode excluir tabelas e dados; avalie o ambiente antes de executá-lo. Os arquivos descrevem a estrutura, sem registros de estoque.
+
+## Planejamento do estoque
+
+- [Matriz dimensional de estoque](matriz-de-estoque.md): métricas por categoria, produto, tempo, centro de distribuição e fornecedor.
+- [Dimensionamento de infraestrutura](dimensionamento-de-infraestrutura.md): hipóteses de capacidade e projeção de armazenamento.
+- [Orçamentos da entrega](orcamentos.pdf): estimativas acadêmicas, não preços atuais.
