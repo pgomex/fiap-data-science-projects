@@ -7,3 +7,13 @@ Trabalho em grupo da FIAP, 2º ano, Fase 6. Este resumo cobre a parte de logíst
 - As visualizações ajudam a interpretar os grupos. Elas não validam rotas, custos nem localização ideal de instalações.
 
 Os dados e as coordenadas originais não foram incluídos. O exercício separado de reconhecimento facial não faz parte desta versão pública.
+
+## Exemplo executável com dados fictícios
+
+O [script demonstrativo](exemplo-agrupamento.py) é uma adaptação didática para o portfólio, não o notebook original. Ele padroniza 12 pontos inventados em um plano cartesiano, compara K-means de 2 a 5 grupos e imprime inércia e silhueta. Não usa rede nem exige bibliotecas externas.
+
+```sh
+python exemplo-agrupamento.py
+```
+
+A configuração com maior silhueta vale apenas para os pontos do exemplo. O método não contempla distâncias de rota, capacidade, custos ou restrições de entrega, e não serve para indicar uma localização real de centro de distribuição.
