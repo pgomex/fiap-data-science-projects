@@ -4,7 +4,7 @@ Trabalhos desenvolvidos em grupo durante o curso de Ciência de Dados da FIAP.
 
 ## [Fase 5 — Data Viz & Data Science](fase-5-data-viz/)
 
-Projeto para o e-commerce fictício Melhores Compras. Analisa vendas da linha PetShop no Power BI e o retorno de campanhas de publicidade com regressão linear em Python.
+Projeto para o e-commerce fictício Melhores Compras. Analisa vendas da linha PetShop no Power BI e explora a relação entre gastos de publicidade e previsão inicial de aumento de vendas usando regressão linear em Python.
 
 **Arquivos:** notebook de análise, base de publicidade, planilha e documentação.
 
