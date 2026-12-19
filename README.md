@@ -50,3 +50,5 @@ Bloco PL/SQL e consulta de chamados por categoria de produto. A pasta explica as
 - [1º ano, Fase 6: Arquitetura de Big Data](1-ano-fase-6-arquitetura-big-data/) — proposta de ingestão, armazenamento e processamento para um e-commerce fictício.
 - [2º ano, Fase 3: Modelagem em Oracle e SQL Server](2-ano-fase-3-modelagem-oracle-sqlserver/) — contexto da entrega e acesso ao diagrama existente.
 - [2º ano, Fase 6: Análise logística](2-ano-fase-6-analise-logistica/) — resumo do exercício de agrupamento de entregas e centros de distribuição.
+
+- [Global Solution: SARA](global-solution-sara/) — proposta de triagem de relatos em desastres, da coleta à visualização.
