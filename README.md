@@ -52,3 +52,5 @@ Bloco PL/SQL e consulta de chamados por categoria de produto. A pasta explica as
 - [2º ano, Fase 6: Análise logística](2-ano-fase-6-analise-logistica/) — resumo do exercício de agrupamento de entregas e centros de distribuição.
 
 - [Global Solution: SARA](global-solution-sara/) — proposta de triagem de relatos em desastres, da coleta à visualização.
+
+- [Challenge IBM: MARK](challenge-ibm-mark/) — estudo de caso de varejo, do desenho à entrega de ETL em Python, Oracle e Power BI.
