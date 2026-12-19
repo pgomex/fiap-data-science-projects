@@ -9,3 +9,5 @@ Trabalho em grupo para a FIAP sobre a pesquisa de satisfação das entregas do e
 - `snowflake_relacional.pdf`: diagrama do modelo.
 
 Os scripts definem a estrutura, sem dados. Execute-os em um ambiente de teste; `apaga.sql` remove as tabelas e seus vínculos.
+
+A [versão atualizada do modelo](Modelo_Dimensional_Atualizado.pdf) foi entregue na Fase 3.
