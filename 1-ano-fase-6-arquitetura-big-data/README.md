@@ -9,3 +9,5 @@ O desenho considera eventos de navegação, interações em redes sociais e dado
 - **Processamento:** Spark é considerado para transformar e organizar os dados antes do consumo analítico.
 
 Este é um desenho acadêmico, não uma solução implantada ou medida em produção. A entrega original e os dados não fazem parte deste repositório.
+
+[Veja o diagrama e as decisões de arquitetura.](arquitetura.md)
