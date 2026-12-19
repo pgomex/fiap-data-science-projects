@@ -22,6 +22,10 @@ Modelo para organizar uma pesquisa de satisfação das entregas do e-commerce fi
 
 **Ferramentas:** SQL Oracle.
 
+## [2º ano, Fase 1 — Modelo dimensional de estoque](2-ano-fase-1-estoque/)
+
+Modelo de estoque para o e-commerce fictício Melhores Compras, com diagramas, dicionário de dados e scripts DDL para Oracle. Os scripts não foram executados; apaga.sql remove tabelas.
+
 ## [1º ano, Fase 4 — Ocorrências do SAC](1-ano-fase-4-sac/)
 
 Script que agrupa ocorrências do SAC por data e gera um gráfico de barras. A pasta inclui o gráfico entregue e explica a ausência do CSV de entrada.
