@@ -35,3 +35,7 @@ Estrutura de banco de dados em Oracle para um sistema de gerenciamento de vídeo
 **Ferramentas:** SQL Oracle e Python.
 ## [1º ano, Fase 2 — Cadastro de produtos](1-ano-fase-2-produtos/)
 Exercício em Python para cadastrar produtos e gerar um arquivo CSV. A pasta explica o funcionamento e os limites do script.
+
+## [1º ano, Fase 3 — SAC e consultas SQL](1-ano-fase-3-sac/)
+
+Bloco PL/SQL e consulta de chamados por categoria de produto. A pasta explica as dependências e os limites dos scripts, não executados nesta revisão.
