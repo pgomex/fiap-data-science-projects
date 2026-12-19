@@ -43,3 +43,10 @@ Exercício em Python para cadastrar produtos e gerar um arquivo CSV. A pasta exp
 ## [1º ano, Fase 3 — SAC e consultas SQL](1-ano-fase-3-sac/)
 
 Bloco PL/SQL e consulta de chamados por categoria de produto. A pasta explica as dependências e os limites dos scripts, não executados nesta revisão.
+
+## Outras entregas da FIAP
+
+- [1º ano, Fase 5: Estatística de vendas](1-ano-fase-5-estatistica-vendas/) — exploração de quantidades, valores atípicos e correlações em Python.
+- [1º ano, Fase 6: Arquitetura de Big Data](1-ano-fase-6-arquitetura-big-data/) — proposta de ingestão, armazenamento e processamento para um e-commerce fictício.
+- [2º ano, Fase 3: Modelagem em Oracle e SQL Server](2-ano-fase-3-modelagem-oracle-sqlserver/) — contexto da entrega e acesso ao diagrama existente.
+- [2º ano, Fase 6: Análise logística](2-ano-fase-6-analise-logistica/) — resumo do exercício de agrupamento de entregas e centros de distribuição.
