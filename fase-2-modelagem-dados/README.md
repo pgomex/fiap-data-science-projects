@@ -4,8 +4,8 @@ Trabalho em grupo para a FIAP sobre a pesquisa de satisfação das entregas do e
 
 ## Arquivos
 
-- `criar.sql`: cria as dimensões e a tabela fato em SQL Oracle.
-- `apagar.sql`: remove as tabelas criadas pelo projeto.
+- `cria.sql`: cria as dimensões e a tabela fato em SQL Oracle.
+- `apaga.sql`: remove as tabelas criadas pelo projeto.
 - `snowflake_relacional.pdf`: diagrama do modelo.
 
-Os scripts definem a estrutura, sem dados. Execute-os em um ambiente de teste; `apagar.sql` remove as tabelas e seus vínculos.
+Os scripts definem a estrutura, sem dados. Execute-os em um ambiente de teste; `apaga.sql` remove as tabelas e seus vínculos.
