@@ -23,3 +23,9 @@ Modelo para organizar uma pesquisa de satisfação das entregas do e-commerce fi
 Script que agrupa ocorrências do SAC por data e gera um gráfico de barras. A pasta inclui o gráfico entregue e explica a ausência do CSV de entrada.
 
 **Ferramentas:** Python, Pandas e Matplotlib.
+
+## [1º ano, Fase 1 — Melhores Compras](1-ano-fase-1-melhores-compras/)
+
+Estrutura de banco de dados em Oracle para um sistema de gerenciamento de vídeos e exercício em Python para classificar a satisfação no atendimento. São artefatos acadêmicos, não uma implantação validada.
+
+**Ferramentas:** SQL Oracle e Python.
